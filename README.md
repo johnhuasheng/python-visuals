@@ -1,3 +1,21 @@
+# Python 视觉实验
+
+通过 GPU 绘制流体爱心、星际轨道、星环与花束，对照 Python 脚本、渲染结果和带代码的演示视频。
+
+[手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/python-visuals/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [流体爱心](https://github.com/johnhuasheng/python-visuals/blob/main/heart_flow.py)
+- [星环](https://github.com/johnhuasheng/python-visuals/blob/main/galaxy_ring.py)
+- [花束](https://github.com/johnhuasheng/python-visuals/blob/main/rose_bouquet.py)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # Python 视觉代码 (GPU 版)
 
 | 文件 | 说明 |
